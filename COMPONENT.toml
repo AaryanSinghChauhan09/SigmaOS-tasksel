@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-tasksel"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "tasksel"
+license = "GPL-3.0-or-later"
+description = "tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state"
+
+[component.metadata]
+category = "packaging"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["tasksel", "sigmaos-tasksel"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 9 unit tests green; clippy -D warnings clean; fmt clean"
+next_milestone = "locale .tlx translation loading; debconf tasksel/first preselection model"

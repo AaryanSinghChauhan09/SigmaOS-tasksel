@@ -27,3 +27,7 @@ cargo fmt --check
   `apt-get install`/`remove` argv tasksel would run.
 - `TaskState` models the installed-task state file (one name per line,
   `#` comments).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tasksel-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

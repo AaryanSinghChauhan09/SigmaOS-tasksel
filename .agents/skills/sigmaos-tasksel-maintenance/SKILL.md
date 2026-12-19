@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tasksel-maintenance
-description: Maintain SigmaOS-tasksel (packaging): tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state
+description: "Maintain SigmaOS-tasksel (packaging): tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state"
 ---
 
 # SigmaOS-tasksel Maintenance & Parity Skill

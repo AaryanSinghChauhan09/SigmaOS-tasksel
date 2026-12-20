@@ -10,8 +10,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state
 - **Implementation:** Rust crate — 2 source file(s), ~535 LOC
 - **Language:** rust · **Maturity:** stable
-- **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
@@ -43,3 +43,7 @@ Fleet-wide rules (apply to every change in this repo):
 - Never commit secrets/keys/tokens — env vars or a secret manager only.
 - Component docs live in the GitHub Wiki; this file is generated status,
   not prose documentation.
+- SigmaOS ships Arch-derived and Debian-derived (trixie) tracks. For
+  Debian-edition work follow the readiness gates in `STATUS.md`
+  (§4.1/§4.1a): d-i preseed parity, `--dry-run`-first destructive ops,
+  lintian/piuparts gates, signed `InRelease`, snapshot pinning.

@@ -4,7 +4,7 @@ tasksel-compatible task selection: .desc task definitions (Task/Relevance/Sectio
 
 ## Overview
 
-`SigmaOS-tasksel` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tasksel` — tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

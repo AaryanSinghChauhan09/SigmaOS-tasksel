@@ -6,7 +6,7 @@ tasksel-compatible task selection: .desc task definitions (Task/Relevance/Sectio
 
 SigmaOS-tasksel is a SigmaOS component. **Kind:** library · **Category:** packaging
 
-**Provides:** `tasksel` `sigmaos-tasksel`
+**Provides:** `tasksel`, `sigmaos-tasksel`
 
 **Depends on:** (none)
 

@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  tasksel  sigmaos-tasksel
+- Provides:  `tasksel`, `sigmaos-tasksel`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

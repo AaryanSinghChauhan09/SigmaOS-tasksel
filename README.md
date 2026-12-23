@@ -30,6 +30,12 @@ Options: `--tasks=DIR` (default `/usr/share/tasksel/tasks`), `--state=FILE`
 `TaskRegistry::load_desc` / `parse_desc`, `section`, `by_relevance`,
 `search`, `render_description`, `apt_argv`, `TaskState`.
 
+## What's next
+
+- Declared next milestone: locale .tlx translation loading; debconf tasksel/first preselection model
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - SigmaOS-debtags — tag database tooling

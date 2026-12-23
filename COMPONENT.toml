@@ -17,6 +17,6 @@ provides = ["tasksel", "sigmaos-tasksel"]
 depends_on = []
 
 [maturity]
-status = "stable"
+status = "Stable"
 test_evidence = "cargo test: 9 unit tests green; clippy -D warnings clean; fmt clean"
 next_milestone = "locale .tlx translation loading; debconf tasksel/first preselection model"

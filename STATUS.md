@@ -34,7 +34,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** locale .tlx translation loading; debconf tasksel/first preselection model
 - **Test evidence:** cargo test: 9 unit tests green; clippy -D warnings clean; fmt clean
 - Declared next milestone: locale .tlx translation loading; debconf tasksel/first preselection model

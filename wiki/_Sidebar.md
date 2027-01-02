@@ -1,6 +1,7 @@
 ## SigmaOS-tasksel
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tasksel — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-tasksel — Regression Matrix
 - [SIGMAOS-TASKSEL_Wiki](SIGMAOS-TASKSEL_Wiki.md) — SigmaOS-SigmaOS-tasksel Component Wiki
 - [tasksel_Wiki](tasksel_Wiki.md) — SigmaOS-tasksel Component Wiki

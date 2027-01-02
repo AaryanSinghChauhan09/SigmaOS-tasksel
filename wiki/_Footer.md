@@ -1,0 +1,1 @@
+**SigmaOS-tasksel** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
